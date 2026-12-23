@@ -84,6 +84,22 @@ body .stage-inner canvas,body .app .section-title{border:none;box-shadow:none}
 body .app .placeholder{transform:none}
 body .app .section-title{padding-left:0}
 body .format[aria-pressed=true] .orientation{border-color:white}
+</style><style>body aside{display:block;height:100%;overflow-y:auto;overflow-x:hidden;scroll-padding:16px}
+body aside>section:first-child,body aside>section:nth-child(2){display:block;overflow:visible;padding-right:0}
+body aside>section+section{margin-top:20px;padding-top:20px}
+body aside .upload{display:flex;flex-direction:column;align-items:center;justify-content:center;height:auto}
+body aside #layers{min-height:0;max-height:none;overflow:visible}
+body aside #demo{width:100%;margin-top:14px}
+body aside .layer{min-height:48px;gap:5px}
+body aside .layer button{min-width:22px;height:28px;padding:0;border:0!important;border-radius:6px!important}
+body aside .layer .name{min-width:0}
+body :focus-visible{outline:2px solid #222;outline-offset:2px}
+body input[type=range]{margin:4px 0 0;height:18px;width:100%;outline:none}
+body input[type=range]:focus-visible{outline:none}
+body .control:has(input[type=range]:focus-visible) output{text-decoration:underline;text-underline-offset:3px}
+body .swatches{display:flex;gap:clamp(6px,1vw,12px);padding:5px;margin-top:6px;flex-wrap:wrap}
+body .swatches button.selected{outline:1px solid #1e1e1e;outline-offset:2px}
+body .swatches button:focus-visible{outline:2px solid #111;outline-offset:2px}
 </style></head><body>
 <header><a class="brand" href="./glass.html"><span class="mark">▱</span> Слои</a><span class="local">● Ваши изображения остаются в браузере</span></header>
 <main><aside><section><div class="eyebrow">01 / ИЗОБРАЖЕНИЯ</div><h1>Стеклянная студия</h1><p class="intro">Разложите свою работу на слои.<br>Посмотрите на неё с другой стороны.</p><label class="upload" id="drop"><span class="plus">＋</span><strong>Добавить изображения</strong><small>PNG, JPG, WebP · до 10 слоёв</small><input id="files" type="file" accept="image/png,image/jpeg,image/webp" multiple></label><div class="list-head"><span>Ваши слои</span><span id="count">0 / 10</span></div><div id="layers"></div><button id="demo" class="text-button">Попробовать на примере ↗</button></section>
